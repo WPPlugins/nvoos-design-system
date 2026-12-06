@@ -104,6 +104,10 @@ The token CSS is framework-agnostic. Optional integrations for JetEngine, JetSma
 
 Yes. Export from Tokens Studio in W3C DTCG mode (or use any DTCG 2025.10 document), then paste it into **Import Tokens** on the Tokens tab. The importer reports every skipped token and refuses partial imports.
 
+= Where do my tokens appear in the block editor? =
+
+Open **Appearance → Editor → Styles → Colors → Edit palette**. The tokens are merged into the theme palette, so they appear in the Theme group next to the theme's own colours and keep their token names (Surface, Accent, Focus Ring and so on). Turn on the Global Styles bridge on the Tokens tab first.
+
 = What happens on uninstall? =
 
 Options, token metadata, the brand kit, the send log and email template posts are removed. On multisite the cleanup runs for every site.
